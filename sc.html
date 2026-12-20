@@ -7657,7 +7657,7 @@ const TTS_VOICES = {
 };
 const TTS_SIL = { s:140, c:140, e:260 };
 
-S.set.voice = S.set.voice || 'yunfan';
+S.set.voice = S.set.voice || 'xiaochen';
 S.set.rate  = S.set.rate  || 0;      // -3 ~ +3
 S.set.human = (S.set.human === undefined) ? 1 : S.set.human;
 S.mk = S.mk || {};
@@ -7798,7 +7798,7 @@ TTS321.init({
   worker: SVC.tts,
   db: 'r321_tts',
   voices: TTS_VOICES,
-  defaultVoice: 'yunfan',
+  defaultVoice: 'xiaochen',
   lang: 'zh-CN',
   sil: TTS_SIL,
   chunk: TTS_CHUNK,
@@ -11108,5 +11108,6 @@ try { GX.boot(); } catch (e) { try { console.error("GX boot", e); } catch (_) {}
   };
 })();
 </script>
+<script src="bgm321.js?v=bg1221"></script>
 </body>
 </html>
