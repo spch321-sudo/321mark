@@ -7129,6 +7129,8 @@ function vMe(){
   <div class="card"><p class="eyebrow">Progress</p>
     <p style="margin:0 0 6px"><b>${startedCh()}</b> chapter${startedCh() === 1 ? "" : "s"} started &nbsp;·&nbsp; <b>${doneCh()}</b> completed all eight stages</p>
     <p class="sm muted" style="margin:0">${pl(Object.keys(S.mem).length, 'verse')} in review &nbsp;·&nbsp; ${pl(Object.keys(S.notes).filter(k => S.notes[k]).length, 'note')}</p></div>
+  <button class="chrow" onclick="try{ECO321.open()}catch(e){}"><span class="chn">🧩</span>
+    <span style="flex:1"><b>More 321 apps</b><span class="s">Notes, devotions, life practice, theology — every 321 app in one place</span></span></button>
   <button class="chrow" onclick="go('me',0,'marks')"><span class="chn">✍</span>
     <span style="flex:1"><b>My highlights &amp; reflections</b><span class="s">${pl(Object.keys(S.mk).length, 'highlight')} &nbsp;·&nbsp; ${pl(Object.keys(S.mk).filter(k=>mkNote(k)).length, 'reflection')}</span></span></button>
   <button class="chrow" onclick="go('me',0,'sage')"><span class="chn">✨</span>
@@ -10438,5 +10440,7 @@ function ttsRateSyncAll(){
 }
 </script>
 <script src="geobook321.js?v=geo1226"></script>
+<script src="eco321.js?v=eco1230"></script>
+<script>/* 生態系：從互動聖經用 #ch=N 連過來，直接打開那一章 */try{ECO321.arrive(function(n){try{if(n>=1&&typeof go==='function'&&D&&D.ch&&n<=D.ch.length)go('course',n);}catch(e){}});}catch(e){}</script>
 </body>
 </html>
