@@ -48,7 +48,7 @@ const MEM_BANK = {
        pic: "Three crosses stand in the darkness, and on the middle one there is no struggle; in the temple far away a heavy veil is torn from top to bottom by an unseen hand." },
   16: { ask: ["Whom did the young man tell the women to go and tell? And where would they see him?", 7, 7], cloze: ["and Peter", "into Galilee"],
        keys: [["Stone", "The stone was very big; looking up, they saw that it had already been rolled back", "16:1–4"], ["Risen", "He has risen. He is not here. See the place where they laid him", "16:5–6"], ["Peter", "Go, tell his disciples and Peter: He goes before you into Galilee", "16:7–8"]],
-       pic: "Day has just broken; three women look up and see that the great stone at the door of the tomb has been rolled aside; inside the tomb a white light shines on the folded linen cloths." }
+       pic: "Day has just broken; three women look up and see that the great stone at the door of the tomb has been rolled aside; inside the tomb a young man in a white robe sits on the right side." }
 };
 const MEM_TIPS = [
   ["Close the book and recall", "Recalling a lesson once with the book closed does more than reading it ten times. It is fine if nothing comes: that moment of straining to remember is the memory taking root."],

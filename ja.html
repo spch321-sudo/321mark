@@ -543,7 +543,8 @@ html[data-dark="1"] .xzm.user{color:#0E1412}
 }
 
 /* ── voice picker ── */
-.vrow{display:flex;gap:8px}
+.vrow{display:flex;gap:8px;flex-wrap:wrap}
+.vrow .vpill{min-width:calc(50% - 4px)}
 .vpill{
   flex:1;border:1px solid var(--line);background:var(--card);color:var(--ink);
   border-radius:13px;padding:11px 6px;font:inherit;cursor:pointer;text-align:center;
